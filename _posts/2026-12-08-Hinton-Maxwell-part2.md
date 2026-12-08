@@ -58,6 +58,11 @@ _书童按：本篇是杰弗里·辛顿（Geoffrey Hinton）2026 年 11 月 2 �
 
 **Geoffrey Hinton (27:56)** So, I think our current situation is like someone who has a very cute tiger cup as a pet. I mean, tiger cups are really nice pets. Um, actually, you know, I just say that I have no idea. I assume they're really nice pets. Um, this is an example of people confabulating. You know how neural nets are meant to be sort of rubbish because they just make stuff up. Well, I just made that up. So, neural nets are rubbish equally to people. Um, they're very like people and they're very unlike normal computer software. So, if you have a tiger cup as a pet, you might get away with a lion because they're social intervals, but not tigers. um you should either get rid of it um or you should figure out a way that is never going to want to kill you because if it ever wants to kill you, you're done. That's the situation we're in with these things.
 
+<figure style="margin: 1.4em auto; max-width: 640px;">
+  <a href="/uploads/2026/12/hinton-maxwell/tiger-cubs.webp"><img src="/uploads/2026/12/hinton-maxwell/tiger-cubs.webp" alt="两只苏门答腊虎幼崽" width="1280" height="853" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>苏门答腊虎幼崽。辛顿借幼虎长大后的危险，说明眼下看似容易驾驭的系统可能变得难以控制。 配图：<a href="https://commons.wikimedia.org/wiki/File:Gfp-sumatran-tiger-cubs.jpg">Yinan Chen / Wikimedia Commons</a>，公有领域（缩放并转为 WebP）。</small></figcaption>
+</figure>
+
 <!-- T002P08 -->
 **辛顿（28:45）** 对整个人类来说，停下人工智能的发展或许是理性的选择：“好吧，这太危险了，有可能毁灭我们，我们干脆停下来。”它很可能不会毁灭我们，但确实有这种可能，所以我们就停下吧。可是我们知道这不会发生，因为公司和国家之间存在竞争，而且人工智能能带来许多好处。所以我要强调，我相信人工智能有可能带来美好前景。我认为我们正面对两种未来：在其中一种未来里，我们找到应对人工智能风险的方法，不仅是生存威胁，还有我没在这里谈到的其他风险。我们由此迎来美好生活，生产力大幅提高。即使一半人口超过60岁也没关系，因为人工智能机器人可以照顾他们。只要我们能想办法分享财富，大家都会过得更好——这还得额外解决一个小问题。
 
@@ -81,6 +86,11 @@ _书童按：本篇是杰弗里·辛顿（Geoffrey Hinton）2026 年 11 月 2 �
 **辛顿（32:41）** 所以，如果提升它们的智能和让它们变得更友善确实可以分开，我们或许就能开展国际合作。好，我希望不同国家能成立研究机构，彼此交流，但不讨论如何让人工智能更聪明——它们不会愿意向彼此透露这一点；而是交流如何训练人工智能，让它变得更友善。让我讲一个进化生物学的小故事。刚开始养笼养鸡时，人们把一大群鸡关在小笼子里，并挑产蛋最多的母鸡繁殖，结果彻底失败了。因为母鸡要在笼子里多产蛋，就得啄其他母鸡，把食物全抢给自己。于是它们变得非常凶狠。这相当于按个体奖励来训练。后来他们改了办法，看哪一笼鸡的总产蛋量最高，就从那一笼里选母鸡来繁殖。这样得到的母鸡就友善多了，因为其他母鸡产蛋多，它们也能获益。最好的办法就是平分食物。这样一群鸡就会过得很愉快——在那种环境下能有多愉快就有多愉快；素食主义者可能还不满意，但我们其他人会觉得够好了。
 
 **Geoffrey Hinton (32:41)** So I think if it's the case that making them more intelligent and making them nicer can be separated, we might be able to get international collaboration. Okay. Um, and my hope is we could get institutes in different countries that talk to each other, not about how to make AI smarter. They won't want to reveal that to each other, but how to what you do so that when you train an AI, you get a nicer AI. And let me just give you one little story from evolutionary biology. When they first started having battery chickens, whole bunch of chickens in a small cage, they bred from the hens that produce the most eggs, that was a complete disaster because for a hen in a cage to produce a lot of eggs, what it has to do is pecket all the other hens and get all the food for itself. And so they got very nasty hens. They were training for individual rewards. Then they switched and they said, "We'll breed from the hens in the cages that produce the most eggs." And then they got very nice hens who were nice to the other hens in the cage because of course they won if the other hens produce more eggs. And the best way to do it is to share the food equally. And you have a whole bunch of happy hyens as happy as you could be in a um not happy enough for a vegan, but happy enough for the rest of us.
+
+<figure style="margin: 1.4em auto; max-width: 640px;">
+  <a href="/uploads/2026/12/hinton-maxwell/barred-rock-hen.webp"><img src="/uploads/2026/12/hinton-maxwell/barred-rock-hen.webp" alt="草地上的横斑洛克母鸡" width="1280" height="960" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>一只横斑洛克母鸡。辛顿用养鸡作例子，比较按单只母鸡产蛋量选育和按整笼总产蛋量选育。 配图：<a href="https://commons.wikimedia.org/wiki/File:Barred_Rock_hen_in_backyard.jpg">Thomas Kriese / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>（缩放并转为 WebP）。</small></figcaption>
+</figure>
 
 <!-- T002P12 -->
 **辛顿（34:05）** 这叫群体选择：选择能够协作的整个群体。如果它们合作，并且共享回报，就会相互协作。训练人工智能时，我们希望采用更接近这种方式的做法，让它们彼此协作，也和我们协作，并让奖励机制鼓励这种合作。尤瓦尔·赫拉利指出，除了语言，我们真正特别之处在于很擅长协作，而这在很大程度上与群体选择有关。

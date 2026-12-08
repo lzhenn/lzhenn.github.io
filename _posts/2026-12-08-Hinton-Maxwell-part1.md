@@ -49,6 +49,11 @@ _书童按：本篇是杰弗里·辛顿（Geoffrey Hinton）2026 年 11 月 2 �
 
 **Geoffrey Hinton (04:09)** So back in 1985 I figured you could actually unify those two theories. They sound very different. But if you took a neural net and you got it to learn to convert word symbols into features, big sets of features. So it has to convert cat into activating all those features. And then you got the features of the words in in a context in a prompt you call it now to activate features for the next word. And then from those activated features you try to predict the next word. Um, what you could do, you could train that whole thing with back propagation, which I'm not going to explain. That is, you're trying to improve your predictions of the next word. When you make a mistake, I guess I am explaining it. When you make a mistake, you send information backwards through the network to change connection strength so you make less of a mistake next time. And what that will learn to do is convert words into features. And it'll create features. it'll learn what the feature should be and have the features interact to predict the features of the next word.
 
+<figure style="margin: 1.4em auto; max-width: 640px;">
+  <a href="/uploads/2026/12/hinton-maxwell/neural-network.webp"><img src="/uploads/2026/12/hinton-maxwell/neural-network.webp" alt="输入层、隐藏层和输出层用不同颜色标记的神经网络示意图" width="873" height="1050" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>人工神经网络的分层结构。辛顿讲到的反向传播会根据预测误差调整层与层之间的连接权重。 配图：<a href="https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg">Glosser.ca / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>（转为 WebP）。</small></figcaption>
+</figure>
+
 <!-- T001P07 -->
 **辛顿（05:09）** 1985年，我让这个方法在一个小系统上跑通了：大约100个神经元、100个训练样例和1000个连接。它非常小，因为当时我用的那台电脑做一次浮点数乘法要花12微秒。现在的电脑比那时快了数十亿倍。不过，无论如何，你可以拿句子，也就是符号串，来学习词语的特征。你还可以利用对词语特征如何相互作用的知识来预测下一个词。因此，系统可以生成句子，而不必把句子预先存储起来；需要时再生成就行。这更像人类记忆的运作方式。
 
@@ -97,6 +102,11 @@ _书童按：本篇是杰弗里·辛顿（Geoffrey Hinton）2026 年 11 月 2 �
 **辛顿（13:42）** 还有一个过程有点像这样：弄清蛋白质如何折叠。对于蛋白质，你拿到一串符号，也就是蛋白质里的碱基，然后要推断它们如何折叠成三维结构。大致说来，彼此相吸的部分会聚在一起，彼此不相吸的部分则不会。把符号折叠成三维结构的过程，比起把自然语言翻译成某种毫无歧义的逻辑语言，更接近理解；或者说，理解更像蛋白质折叠，而不像人们一直以为的那种翻译。好。
 
 **Geoffrey Hinton (13:42)** So there's another process that's a bit like that. Um, which is figuring out how you fold a protein. So with proteins, you get a string of symbols, the bases in the protein, and you have to figure out how they fold up in 3D. So the bits that like each other go together, and the bits that don't like each other don't go together. Um, roughly speaking. And so you can see the process of folding a protein up, getting symbols to get a 3D structure is more like understanding um or rather understanding is more like that than it is like translating from uh natural language into some unambiguous logical language which is what the people always thought it was. Okay.
+
+<figure style="margin: 1.4em auto; max-width: 640px;">
+  <a href="/uploads/2026/12/hinton-maxwell/protein-folding.webp"><img src="/uploads/2026/12/hinton-maxwell/protein-folding.webp" alt="多肽链折叠成三维结构的示意图" width="994" height="440" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>多肽链折叠成三维结构。辛顿借这个过程比喻词语如何随上下文改变、彼此契合。 配图：<a href="https://commons.wikimedia.org/wiki/File:Protein_folding.png">DrKjaergaard / Wikimedia Commons</a>，公有领域（转为 WebP）。</small></figcaption>
+</figure>
 
 > 译注：字幕原文为 “bases”。蛋白质的组成单元是氨基酸，碱基则是核酸的组成部分。这里的类比指从一串氨基酸的排列推断蛋白质的三维结构。
 

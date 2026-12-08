@@ -46,6 +46,11 @@ _书童按：本篇是杰弗里·辛顿（Geoffrey Hinton）2026 年 11 月 2 �
 
 **Geoffrey Hinton (40:58)** Yeah, I just said all that. Um and I just said all that. So can a computer have a subjective experience? And the first thing I need to say is it cannot have a subjective experience in the sense in which most people think they have a subjective experience, but they're wrong about that. It's not that we have subjective experiences in the sense you think. And computers can also have them. No, they can't have them, but you don't have them either. Okay, that's the argument. Um, but they can use the words just like we use them. So, I take a computer um Yeah. and it's got a robot arm and language and a camera and I train it up and if I put an object straight in front of it and say point to the object, it points to the object. But now I put a prism in front of its lens and then I put an object straight in front of it without it seeing. I put an object straight in front of it and say point to the object and it points there and I say no, that's not where the object is. I put a prism in front of your lens um and the object's actually traight in front of you. And the chatbot says probably on the next slide, um, yeah, the chatbot says, "Oh, I see the prison bent the light rays. So the object's actually straight in front of me, but I had the subjective experience. It was there."
 
+<figure style="margin: 1.4em auto; max-width: 580px;">
+  <a href="/uploads/2026/12/hinton-maxwell/prism-refraction.webp"><img src="/uploads/2026/12/hinton-maxwell/prism-refraction.webp" alt="入射光线在棱镜的两个界面发生偏折的光路图" width="1100" height="617" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>光线穿过棱镜会改变方向。在辛顿的思想实验中，这会让摄像头把物体看在偏离实际位置的地方。 配图：<a href="https://commons.wikimedia.org/wiki/File:Prism_ray_trace.svg">NathanHagen / Wikimedia Commons</a>，公有领域（转为 WebP）。</small></figcaption>
+</figure>
+
 <!-- T003P06 -->
 **辛顿（42:16）** 如果聊天机器人这么说，它对“主观体验”这个词的使用完全正确，因为它的意思是：我的感知系统在欺骗我。但如果它没有欺骗我，物体就应该在那里。接着继续训练这个装有棱镜的聊天机器人，最终当你把物体放在它面前时，即使棱镜还在，它也能看准物体就在正前方。人也完全一样：戴上棱镜用几个小时后，你就会开始看准东西的位置。因此，聊天机器人能有主观体验，而且和我们拥有主观体验的意义完全相同，只是这种意义并非你们想象的那种。我不是说聊天机器人在内在剧场里有感质；那纯属胡扯，我们也没有那种东西。接下来就来到这个问题：人工智能能有情绪吗？
 
@@ -117,6 +122,11 @@ _书童按：本篇是杰弗里·辛顿（Geoffrey Hinton）2026 年 11 月 2 �
 **辛顿（49:49）** 好，我想我现在明白你的问题了。模型里的情绪表征，很可能有很多来自处理数据、理解人们表现出情绪的句子。但我不明白为什么它们不能在系统里自己产生情绪，而不只是模仿人类。1973 年，我见过一台电脑表现出情绪。那是在爱丁堡，当时电脑还很弱。那是个有夹爪的机器人，夹爪就像两只手。你铺一块黑色毛毡，这样背景颜色就很均匀，把一套小木头玩具汽车的零件放上去，它会把零件捡起来组装成汽车。它的视觉不太好；零件分开放时它能组装，可零件堆成一堆时就看不清楚。于是它会用两只手把那堆零件扫开。它是被编程这样做的。所以它是被编程成表现出情绪的。但如果它是自己发现这种做法，你会说那是一种情绪。我也会说那是一种情绪。
 
 **Geoffrey Hinton (49:49)** Okay, I think I understand the question now. I think probably a lot of the emotional representation inside come from um processing data and trying to understand sentences which exhibit which are people having emotions but I don't see why they can't also arrive at um emotions in the system not from just mimicking people. So in 1973 I saw a computer have an emotion. Um it was in Edinburgh. Computers were very weak then. Um and it was a robot that had a gripper that was just two just two hands like that. And you took a black piece of felt. Um so the background was very uniform and you put bits of a little wooden toy car and it would pick them up and assemble the car. and his vision wasn't very good. So if you put them separately, it could assemble the car. But if you put them in a heap, it couldn't see what was going on. So what it would do is it would take its two hands and it would swipe the pile. Now it was programmed to do that. So it was programmed to behave emotionally. But if it figured out that for itself, you would say that was an emotion. I would say that was an emotion.
+
+<figure style="margin: 1.4em auto; max-width: 580px;">
+  <a href="/uploads/2026/12/hinton-maxwell/freddy-ii.webp"><img src="/uploads/2026/12/hinton-maxwell/freddy-ii.webp" alt="爱丁堡大学的 Freddy II 机器人" width="1074" height="1050" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>爱丁堡大学的 Freddy II 机器人，能辨认零件并组装玩具车。这张档案照对应辛顿在问答中回忆的同一研究项目。 配图：<a href="https://commons.wikimedia.org/wiki/File:Freddy-II-Robot.jpg">爱丁堡大学信息学院 Freddy II 项目 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>（缩放并转为 WebP）。</small></figcaption>
+</figure>
 
 ## 经济制度能适应人工智能吗
 
