@@ -32,6 +32,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 
 **Brian Greene (00:35)** My guest today has been called the Mozart of Mathematics. And for once, this comparison to Mozart is not hype. Terence Tao was a child prodigy who grew up to be one of the most inventive and one of the most imaginative mathematicians of our era. In 2006, he was awarded the Fields Medal, and many of you know that's the highest honor in mathematics. And among the qualities that really distinguish him, that set him apart is his range. Tao has made major contributions in a really remarkable number of areas. These include the mathematics of waves and signals, the equations that describe how fluids flow, the patterns that are hidden within the prime numbers and much, much more. And now, he has written a wonderful new book. It's called "Six Math Essentials," and it brings his way of thinking about mathematics to general audiences.
 
+<figure style="margin: 1.4em auto; max-width: 321px;">
+  <a href="/uploads/2026/12/tao-wsf/tao-icm.webp"><img src="/uploads/2026/12/tao-wsf/tao-icm.webp" alt="2006 年在马德里参会的陶哲轩" width="321" height="300" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>2006 年，陶哲轩在马德里国际数学家大会上获颁菲尔兹奖。 图源为 <a href="https://commons.wikimedia.org/wiki/File:Terence_Tao.jpg">Gert-Martin Greuel</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a>（转为 WebP）。</small></figcaption>
+</figure>
+
 <!-- T003P02 -->
 **格林（01:38）** 在这次谈话中，我们会讨论数学与美、数学中的创造力，当然还有 AI 对数学和数学教育的影响，还有，透过数学，我们或许能看出现实究竟是什么样的。那么，下面就是我与陶哲轩的对话。陶哲轩，谢谢你来参加。
 
@@ -220,6 +225,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 **陶哲轩（20:10）** 是啊，英雄般的故事有很多很多，尤其越往历史深处看，当时能帮上忙的技术越少，现成的数学工具也越少。所以，人们常常只能徒手计算。让我印象最深的故事之一，就是约翰内斯·开普勒的故事。这里涉及的都是数学、物理和天文学。你知道，我想你肯定知道这个故事，开普勒是第一个正确推算出行星运动规律的人。这是个复杂的数学问题，因为比如说，他试图根据地球上的观测追踪火星的轨道，可地球也在运动。所以地球在动，火星也在动，而他手里只有各个时点、各个日期观测到的方向，比如从地球看去火星的赤纬。
 
 **Terence Tao (20:10)** Yeah, there are many, many heroic stories, especially the older back you go, you know, when there was less technology and less existing mathematical tools to help you. So, people were computing with bare hands, often. I mean, one of the stories that impressed me the most is Johannes Kepler. I mean, it's all math and physics and astronomy. You know, so I'm sure you know the story, but, you know, Kepler was the first to correctly work out the motion of the planets. And it was a complicated mathematical problem because he was trying to, for example, track the orbit of Mars using observations from the Earth, but Earth was moving, as well. So, Earth was moving and Mars was moving and all he had was the directions at any point, at any date and time, like the declination of Mars from the Earth.
+
+<figure style="margin: 1.4em auto; max-width: 570px;">
+  <a href="/uploads/2026/12/tao-wsf/kepler-mars.webp"><img src="/uploads/2026/12/tao-wsf/kepler-mars.webp" alt="开普勒绘制的火星地心视运动轨迹，曲线上有多个回环" width="1060" height="964" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>开普勒在《新天文学》（1609）中画下了从地球看去的火星轨迹。图中的回环正是火星看似在倒退的那段路。 图源为 <a href="https://commons.wikimedia.org/wiki/File:Kepler_Mars_retrograde.jpg">Johannes Kepler</a>，公有领域（转为 WebP）。</small></figcaption>
+</figure>
 
 <!-- T030P02 -->
 **陶哲轩（21:07）** 可当时有两个未知量，地球的轨道和火星的轨道。所以，他没法通过三角测量来求出其中任何一个。但他想出了一个天才的办法。得益于前人哥白尼的工作，他至少知道火星的公转周期。我想是687天左右，火星就会回到原来的位置。于是，他拿到第谷·布拉赫的天文数据，每隔687天抽取一次，这样火星就仿佛固定住了。然后，他就能根据这些数据进行三角测量，至少先算出地球的轨道。再以此为基础，反过来推算火星的轨道。这真是一次了不起的计算壮举，尤其是他当时根本没有电子表格、电脑之类的东西。他几乎没有现代意义上的三角学，却还是做到了。所以，有些故事，尤其是早年那些艰难的数学问题如何被解决的故事，真的非常令人佩服。

@@ -47,6 +47,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 
 **Terence Tao (26:49)** Yeah, no, it is very traumatic right now because this competitive culture is very, yeah, it's very ingrained. But humans also can collaborate and, you know, competition is not the only way to move things forward. For example, just to give one example, consider Wikipedia. So, Wikipedia is a collaborative effort, you know. People create pages, they update each other's people's other pages, and there's a sense of building towards a common shared resource. There isn't really this competitive race, you know, I need to write to create this page before someone else does, you know. If someone else does something that you're planning to do, then I would imagine for many Wikipedia editors, you know, people they're just happy. This is less work for them. And, you know, in the other sciences, they have moved towards big collaborative projects. No one can discover the Higgs Boson by themselves. You have to work in large teams and.
 
+<figure style="margin: 1.4em auto; max-width: 720px;">
+  <a href="/uploads/2026/12/tao-wsf/cms.webp"><img src="/uploads/2026/12/tao-wsf/cms.webp" alt="CMS 探测器记录的一次质子碰撞，粒子径迹从中心向外散开" width="1500" height="960" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>2012 年，欧洲核子研究中心的 CMS 探测器记录下这次质子碰撞。陶哲轩用寻找希格斯玻色子的故事，说明大团队如何分工合作。 图源为 <a href="https://commons.wikimedia.org/wiki/File:CMS-PHO-EVENTS-2012-007-1.png">CMS Collaboration、Thomas Mc Cauley、Lucas Taylor</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>（转为 WebP）。</small></figcaption>
+</figure>
+
 <!-- T035P01 -->
 **格林（27:49）** 不过，当时也就那么几个团队。你知道，在集体层面上，还是有那么一点竞争的气氛。
 
@@ -75,6 +80,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 **Terence Tao (30:24)** Yeah. Well, it exists, but it isn't reaching its full potential. You know, so if those aliens could then teach classes and get our species to also become good at these problems as well and get something out of these problems, these problems, you know, the Riemann hypothesis. Well, Riemann hypothesis is maybe exceptional, but most problems in pure mathematics are not valuable for their own sake specifically. Actually, a good example here is the regularity problem for Navier-Stokes, which was solved, this singularity formation. Navier-Stokes is a system of equation that does model fluids, incompressible fluids in the real world. But this particular problem, there's no way to physically create the initial conditions that these arguments, that the proof of singularity of Navier-Stokes actually shows its exists. You know, it would be far too large for any physical system to model. And at some point, well before singularity happens, the equations would break down and they would undergo some other dynamics than Navier-Stokes. So, it isn't of direct practical significance.
 
 > 译注：“已经解决”沿用访谈中的说法。字幕未说明这里的方程设定和证明出处，不能据此断定[克雷数学研究所列出的千禧年难题](https://www.claymath.org/millennium/Navier-Stokes-Equation/)已获正式认定。
+
+<figure style="margin: 1.4em auto; max-width: 620px;">
+  <a href="/uploads/2026/12/tao-wsf/wake.webp"><img src="/uploads/2026/12/tao-wsf/wake.webp" alt="飞机飞过彩色烟雾，尾流卷成清晰的涡旋" width="1500" height="1226" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>NASA 用彩色烟雾显出飞机身后的涡旋。照片记录的是实际气流，访谈中讨论的奇点则是数学模型里的问题。 图源为 <a href="https://commons.wikimedia.org/wiki/File:Airplane_vortex.jpg">NASA Langley Research Center</a>，公有领域（转为 WebP）。</small></figcaption>
+</figure>
 
 <!-- T039P01 -->
 **格林（31:44）** 理解问题的主体有没有生命，这一点很重要吗？那么，外星人和 AI 有什么区别？是因为一个活着，另一个没有生命吗？我是说，你在判断某件事何时算是被理解时，界线画在哪里？
@@ -272,6 +282,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 **陶哲轩（47:50）** 对，是按程序生成的。于是我们有了一套系统性的问题，而且它们彼此相关。比如说，你解决其中一道题，有时就能自动地、不费额外工夫地得到其他几道题的答案。我的目标是看看能不能通过众包来做这件事。后来有大约50个人参与，有些人手算，有些人用计算机。许多问题可以自动处理，所以计算机就能解决。少数问题确实很棘手，需要人类的思考和机巧。但我们事先不知道哪些难、哪些容易。所以这个项目的一部分，就是试着了解这组问题的难度分布。因为大家是在合作，而不是竞争，人们也愿意分享，“哦，我试了这种方法，它解决了这一组问题，但在那一组上失败了。”
 
 **Terence Tao (47:50)** Right. They were procedurally generated, yeah. So, there was a systematic set of these problems. And they were linked. Like, if you could solve one of these problems, sometimes you could just automatically for free get some other ones. And my goal was to see whether you could crowdsource this. And so, we got like 50 people contributing. Some people were doing things by hand, some people were using computers. Many of these problems were automatable, and so a computer. A few were really tricky and required actually human thought and cleverness. But we didn't know which ones in advance were hard, which ones were easy. So, part of the project was to kind of understand the difficulty landscape of this set of problems. Because everyone was collaborating rather than competing, people did share, oh, I tried this technique and it solved this set of problems, but it failed at this set.
+
+<figure style="margin: 1.4em auto; max-width: 750px;">
+  <a href="/uploads/2026/12/tao-wsf/implications.png"><img src="/uploads/2026/12/tao-wsf/implications.png" alt="等式理论项目的局部关系图，连线将不同编号的等式串在一起" width="1279" height="660" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>陶哲轩团队绘制的部分等式之间的蕴含关系。沿着这些关系推下去，一道题的结论有时能直接给出另外几道题的答案。 图源为 <a href="https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/images/subgraph.png">Equational Theories Project</a>，<a href="/uploads/2026/12/tao-wsf/apache-2.0.txt">Apache 2.0</a>。</small></figcaption>
+</figure>
 
 <!-- T068P02 -->
 **陶哲轩（48:46）** 大家在聊天室里既分享成功的结果，也分享失败的结果，效果很好。系统还会自动计算完成率，大家都看得见。每次有人用上一个新工具，这个百分比都会下降，不过，我们把剩下那些还解不出的题筛了出来。用这种方式做数学非常有意思。是啊，三个月内，我们就解决了所有问题。

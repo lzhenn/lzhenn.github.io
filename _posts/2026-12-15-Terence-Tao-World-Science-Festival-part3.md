@@ -25,6 +25,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 
 **Terence Tao (54:19)** Yeah, this is still a work in progress. Eventually, I think it will play a really important role, but it's so easy to use it badly. So, one of the dangers of AI use is de-skilling, that if you use AI to do something for you, very quickly you get dependent on it. And so, programmers who use AI to generate code, very quickly they lose their ability to code manually, even if they've done it for years. And if you're a child and, you know, if you haven't learned how to work things out on pen and paper and you, say, in math, and you turn an AI tool immediately, I mean there's already studies that people who do that, their homework scores are amazing, but you test on basic conceptual knowledge, and they've crashed. Now it doesn't have to be that way. So, we've had this precursor with calculators 50 years ago.
 
+<figure style="margin: 1.4em auto; max-width: 255px;">
+  <a href="/uploads/2026/12/tao-wsf/hp35.webp"><img src="/uploads/2026/12/tao-wsf/hp35.webp" alt="带红色数字显示屏和三角函数键的 HP-35 计算器" width="945" height="1500" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>1972 年问世的 HP-35 袖珍科学计算器。陶哲轩小时候喜欢用计算器反复乘以同一个数，观察数字怎样变化。 图源为 <a href="https://commons.wikimedia.org/wiki/File:Hp-35_1972.jpg">Holger Weihe</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>（转为 WebP）。</small></figcaption>
+</figure>
+
 <!-- T080P02 -->
 **陶哲轩（55:21）** 你看，如果不教学生算术，只给他们计算器，他们的算术作业都能做出来，但如果只是盲目使用，就不会形成数感。不过，孩子们自己摆弄计算器，也能从中培养数感。我小时候就会把一个数反复乘以 1.1，看看会出现什么规律。你也可以通过使用这些计算器来学习。所以，我们的教育体系得设法同时容纳传统的数学学习方式和借助 AI 的学习方式。不过，要找到合适的范式还需要一段时间。我想我们可能得改变课堂形式。通常的做法是，至少在数学课上，讲师花一个小时在黑板上讲数学，学生回家做作业。
 
@@ -160,6 +165,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 
 > 译注：字幕中的 “Bridge of Falls” 据上下文推断指“驴桥”（Pons Asinorum）。通常这样称呼的是《几何原本》卷一[命题 5](https://mathworld.wolfram.com/PonsAsinorum.html)，即等腰三角形两底角相等。这里口述的是它的逆命题，即两角相等则对边相等。
 
+<figure style="margin: 1.4em auto; max-width: 300px;">
+  <a href="/uploads/2026/12/tao-wsf/euclid.webp"><img src="/uploads/2026/12/tao-wsf/euclid.webp" alt="等腰三角形 ABC 的两腰向下延长，辅助线交叉成桥形" width="800" height="1000" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>《几何原本》卷一命题 5 的“驴桥”图。已知 AB 与 AC 等长，要证明的是 B、C 两处的底角相等。 图源为 <a href="https://commons.wikimedia.org/wiki/File:Euclid_1_5_en.svg">Dmcq</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>（转为 WebP）。</small></figcaption>
+</figure>
+
 <!-- T099P01 -->
 **格林（1:09:34）** 林肯做了什么？
 
@@ -176,6 +186,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 **格林（1:09:53）** 对，对，对，对。因为还有一位总统，詹姆斯·加菲尔德，发表过一篇数学论文，叫《勾股定理的证明》。我最近才知道这件事，挺……所以，也许有些总统确实有足够的智力水平，配得上那个职位，也许不是所有人都如此。那往后看，你觉得对于不打算从事数学的学生，我们会从哪里开始划线，说，‘看，是的，他们生活中可能需要用一些数学，但 AI 如此擅长这件事，学到 X，也就没必要再逼他们往下学了。’我是说，X 是代数吗？还是基础算术？在随时可以使用 AI 的时代，要做一个合格的世界公民，最低限度需要懂多少数学？
 
 **Brian Greene (1:09:53)** Right, right, right, right. Because there's another president, James Garfield, who published a math paper, "Proof of the Pythagorean Theorem," which I learned recently, which is kind of. So, maybe there are some presidents who actually have the intellectual firepower to warrant being in that position, perhaps not all. And so, going forward, do you think the students who are not gonna go into mathematics, where do you think we're gonna start to draw the line and say, "Look, yeah, they may need to use some math "in their lives, but since AI is so good, "it's just not worth pushing them to go beyond X." I mean, is X algebra? Is it basic arithmetic? I mean, what's the minimum viable knowledge in math to be a good citizen of the world in an era where AI is at your disposal?
+
+<figure style="margin: 1.4em auto; max-width: 310px;">
+  <a href="/uploads/2026/12/tao-wsf/garfield.webp"><img src="/uploads/2026/12/tao-wsf/garfield.webp" alt="直角梯形由两个蓝色直角三角形和中间的浅黄色三角形组成" width="800" height="991" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>加菲尔德的证明把两个全等的直角三角形拼进一个梯形。把三个三角形的面积相加，再与梯形的面积公式对照，就能推出勾股定理。 图源为 <a href="https://commons.wikimedia.org/wiki/File:Garfield_Pythagoras.svg">Gauravjuvekar</a>，公有领域（转为 WebP）。</small></figcaption>
+</figure>
 
 <!-- T102P01 -->
 **陶哲轩（1:10:50）** 是的，我觉得数学素养实际上比以往任何时候都更重要。如果你不懂数字、概率之类的东西，就很容易受到影响，比如社交媒体上的宣传活动。别人以一种骗人的方式大谈统计数据，就可能影响你，而你没有任何防御能力。我觉得数学教育得多给学生几条路走。现在有一连串课程，比如代数预备、代数、微积分，等等。如果你在这条线上任何一点卡住，就没法再往前走。所以，如果数学有更多路径，你就可以像我说的那样，不学技术细节而探索概念框架；反过来也可以只专注技巧，把它做成某种游戏。比如有些扑克爱好者群体没有受过高等数学训练，却为了……自己重新发明了不少概率论。

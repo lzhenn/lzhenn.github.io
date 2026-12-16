@@ -37,6 +37,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 
 **Brian Greene (1:20:06)** And just to push on that a little bit, so, like, is the Pythagorean theorem out there in some objective sense? Or is the notion of a triangle a human invention? Because there aren't any real triangles in the real world. You know, is the relationship between its sides a powerful insight about a concept that we invented, and then the pattern is something that we recognize? Or is it somehow out there?
 
+<figure style="margin: 1.4em auto; max-width: 440px;">
+  <a href="/uploads/2026/12/tao-wsf/pythagoras.webp"><img src="/uploads/2026/12/tao-wsf/pythagoras.webp" alt="直角三角形三边上的正方形，绿色和蓝色图块展示面积关系" width="800" height="838" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>把两条直角边上的正方形分割后重新拼排，恰好能铺满斜边上的正方形。格林追问的是，人类发明了三角形，还是发现了这个关系？ 图源为 <a href="https://commons.wikimedia.org/wiki/File:Pythagorean_theorem_rearrangement.svg">Brews ohare、Gauravjuvekar</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>（转为 WebP）。</small></figcaption>
+</figure>
+
 <!-- T112P01 -->
 **陶哲轩（1:20:36）** 对。现代对勾股定理的理解是，它描述了某一类空间的基本几何特征，这类空间叫希尔伯特空间。最明显的例子就是平面，但还有其他例子，包括无限维空间。希尔伯特空间的结构如此丰富，又有那么多好的性质，以至于它感觉就像一个真正存在的数学对象。比如说，一个外星物种最终也会发现希尔伯特空间这个概念。一旦你有了这种空间的概念，知道它满足勾股定理，还有无数其他很酷的事实，就会期待在现实生活中也开始见到它。比如量子力学出现后，希尔伯特空间恰好成了描述量子力学的完美语言。大数据兴起后，人们把图像或其他特征丰富的数据看作极高维希尔伯特空间中的向量。这个视角也带来了丰硕的成果。
 
@@ -146,6 +151,11 @@ _书童按：本篇是世界科学节（World Science Festival）于 2026 年 12
 **陶哲轩（1:33:50）** 我想最终会的。是的，我觉得，关于这一点我在别处也写过，AI 总体上正迫使我们经历某种哥白尼革命。最初的哥白尼革命是把地球从宇宙中心的位置移开。起初人们很难接受，比如说，太阳比地球大得多，太阳并没有像看起来那样绕地球转，实际是地球绕太阳转，太阳又绕银河系中心转，等等。不过，我们适应了。好吧，有些人还是很难接受这个概念，但至少物理学家和天文学家接受了这个事实。事实上，随着时间推移，他们采取了一种相反的思维方式，也就是哥白尼原理，认为地球在宇宙中没有特殊地位，宇宙其他所有地方都遵循相同的物理定律。这是一条非常、非常富有成效的原理。
 
 **Terence Tao (1:33:50)** Eventually, I think so. Yeah, so I think, so I've written about this elsewhere, that AI in general is forcing us in a kind of Copernican Revolution. So, the original Copernican Revolution was decentering the role of the Earth as the center of the universe. That it was very hard initially to accept that, for example, that the sun was much larger than the Earth and the sun wasn't going around the Earth, which is what it looks like, but actually the Earth is going around the sun and the sun is going around the center of the Milky Way and so on and so forth. But yeah, we got over it. Well, some people still have trouble with the concept, but physicists and astronomers at least, they accept this fact. And in fact, in time they adopted the opposite mindset, the Copernican Principle, that the earth has no privileged role in the universe and that every other part of the universe has the same laws of physics. Very, very fruitful principle.
+
+<figure style="margin: 1.4em auto; max-width: 540px;">
+  <a href="/uploads/2026/12/tao-wsf/copernicus.webp"><img src="/uploads/2026/12/tao-wsf/copernicus.webp" alt="哥白尼绘制的日心体系图，太阳居中，地球位于第三条行星轨道" width="809" height="741" loading="lazy" style="display: block; max-width: 100%; height: auto; margin: auto;"></a>
+  <figcaption><small>哥白尼《天体运行论》（1543）中的日心体系图。在陶哲轩的类比里，这一次要重新考虑的是人类智能在各种智能中的位置。 图源为 <a href="https://commons.wikimedia.org/wiki/File:Copernican_heliocentrism_diagram.jpg">Nicolaus Copernicus</a>，公有领域（转为 WebP）。</small></figcaption>
+</figure>
 
 <!-- T124P02 -->
 **陶哲轩（1:34:55）** 所以，我们正处在一场认知领域的哥白尼革命的开端。几千年来，我们一直以为人类智力是智力宇宙的中心。也许还有些动物、计算器之类的东西，但从某种意义上说，它们都围绕人类智力运行。可现在，AI 这颗行星出现了。也许借助某种类似望远镜的工具，我们还会发现一整类前所未见的智力活动。而许多我们认为是人类智能所独有、处于核心地位的东西，比如意识之类，实际上可能变得越来越不相关。过去人们会争论 AI 有没有意识等等。我甚至不确定这是不是个有意义的问题。这就像在问，宇宙的中心究竟是地球还是太阳？好像这么问就有问题。它感觉是个重要问题，但我想那是因为我们的哲学视角错了。
