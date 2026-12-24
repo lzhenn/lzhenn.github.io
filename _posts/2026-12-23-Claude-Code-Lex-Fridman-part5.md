@@ -11,7 +11,7 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 
 [原版视频](https://www.youtube.com/watch?v=Ghu6Od2nCuA) · [节目原页（2026 年 12 月 20 日）](https://lexfridman.com/boris-cherny-katelyn-lesse) · [英文文字稿](https://lexfridman.com/boris-cherny-katelyn-lesse-transcript)。原节目、视频及文字稿版权归 Lex Fridman Podcast 及相关权利人所有。本中英文对照翻译稿件，仅作为交流学习之用。
 
-时间戳和说话人沿用英文文字稿，时间与视频章节有偏移。未逐句核听音频。插图为编者选配。
+时间戳沿用英文文字稿，对应 YouTube 视频版。说话人已对照原片复核，少数重叠的简短插话按声音和上下文判断。插图为编者选配。
 
 ## 模型和运行框架各管什么？
 
@@ -231,9 +231,9 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 **Boris Cherny (02:16:32)** And this is just like, this is a lot of the work of engineers. It’s like drudgery. Like this is not the fun part. But I think one thing that’s been kind of interesting the last couple years is actually the migrations are much lower cost, and so you use it as a tool even more often- … than you used to. So for example, for Claude Code, we had a bunch of these Rust dependencies, and about a year ago, I actually converted them the opposite way to TypeScript.
 
 <!-- T387P01 -->
-**莱克斯（02:16:54）** 不错。
+**凯特琳（02:16:54）** 不错。
 
-**Lex Fridman (02:16:54)** Nice.
+**Katelyn Lesse (02:16:54)** Nice.
 
 <!-- T388P01 -->
 **鲍里斯（02:16:54）** 因为 Claude Code 的核心代码库是 TypeScript。用 Rust 就会有这种输入输出，成本可能挺高，因为 TypeScript 和 Rust 代码得来回交换数据。所以 Rust 里的代码很高效，但跨越边界的代码或者数据传输效率不高。我做的就是让 Claude 用 TypeScript 重写 Rust 代码，然后告诉它“优化，继续优化，直到比原来的 Rust 快。”还让它不断在真实代码上做性能分析。其中一个例子就是模糊文件搜索。在 Claude 里输入 @ 符号时，我们会自动补全一些文件名。

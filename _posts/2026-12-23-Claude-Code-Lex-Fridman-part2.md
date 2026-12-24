@@ -11,7 +11,7 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 
 [原版视频](https://www.youtube.com/watch?v=Ghu6Od2nCuA) · [节目原页（2026 年 12 月 20 日）](https://lexfridman.com/boris-cherny-katelyn-lesse) · [英文文字稿](https://lexfridman.com/boris-cherny-katelyn-lesse-transcript)。原节目、视频及文字稿版权归 Lex Fridman Podcast 及相关权利人所有。本中英文对照翻译稿件，仅作为交流学习之用。
 
-时间戳和说话人沿用英文文字稿，时间与视频章节有偏移。未逐句核听音频。插图为编者选配。
+时间戳沿用英文文字稿，对应 YouTube 视频版。说话人已对照原片复核，少数重叠的简短插话按声音和上下文判断。插图为编者选配。
 
 ## 工程师的一天
 
@@ -71,11 +71,9 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 **Katelyn Lesse (00:30:51)** So yes, there’s obviously a ton of time spent interacting with Claude on any given day at any given moment, but I would say more of the balance has shifted towards replacing the time putting hands on keyboard, implementing and writing lines of code, to interacting with other humans, thinking, designing these types of problems instead.
 
 <!-- T099P01 -->
-**鲍里斯（00:31:12）** 不过我肯定有不少工程师……这话我得看着你说，鲍里斯，Anthropic 也有这样的人，他们花……因为你说的是，好，有个不错的工作生活平衡。不是，人与 AI 的平衡。凯特琳说得特别像“对，挺好的”。可与此同时，我敢说 Anthropic 有些工程师一天到晚都在跟 Claude 聊天。
+**莱克斯（00:31:12）** 不过我肯定有不少工程师……这话我得看着你说，鲍里斯，Anthropic 也有这样的人，他们花……因为你说的是，好，有个不错的工作生活平衡。不是，人与 AI 的平衡。凯特琳说得特别像“对，挺好的”。可与此同时，我敢说 Anthropic 有些工程师一天到晚都在跟 Claude 聊天。
 
-**Boris Cherny (00:31:12)** But I’m sure there’s quite a few engineer… I’m gonna look at you, Boris, also at Anthropic who spend… ‘Cause you’re making it, okay, there’s a nice work-life balance. No, not work-life balance, but human-AI balance. Katelyn’s being very, like, “Yeah, it’s very nice.” And then meanwhile, I’m pretty sure there’s engineers at Anthropic that are like very high percentage of the day spent talking to Claude.
-
-> 译注：原稿将这段话标作鲍里斯，但说话人正对着鲍里斯发问，又以第三人称提到凯特琳，按上下文推测可能是莱克斯。署名照录。
+**Lex Fridman (00:31:12)** But I’m sure there’s quite a few engineer… I’m gonna look at you, Boris, also at Anthropic who spend… ‘Cause you’re making it, okay, there’s a nice work-life balance. No, not work-life balance, but human-AI balance. Katelyn’s being very, like, “Yeah, it’s very nice.” And then meanwhile, I’m pretty sure there’s engineers at Anthropic that are like very high percentage of the day spent talking to Claude.
 
 <!-- T100P01 -->
 **凯特琳（00:31:38）** 哦，那当然。有些——
@@ -118,11 +116,9 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 **Boris Cherny (00:33:47)** You’re kinda always just kind of going around. And that’s, I think that’s exactly what we’ve done is, like, we’ve helped Claude run for longer, and that’s been part model training, part kinda better environment so that it has a place where it can run while the computer is closed. And the other part has been auto mode. Yeah, like that’s been huge. I think these days I probably spend 50% of my day talking to Claude, maybe 50% talking to people, something like that.
 
 <!-- T108P01 -->
-**凯特琳（00:34:17）** 嗯，这可能也跟你的职位、领导角色有关。因为你说 90%，我发现除了做播客之类的事，我——我这儿还是稳稳当当的 90%。什么都没变，只是方式不同了。因为同时管理多个终端时，需要人介入的地方越少，你能接的任务就越多。任务可以非常大。其实有时任务越大，互动反倒越少。但你可以……我是说，或许这只能说明我的生活有多乱，有那么多小问题要解决。我感觉有生以来第一次，我真的能把它们解决了。
+**莱克斯（00:34:17）** 嗯，这可能也跟你的职位、领导角色有关。因为你说 90%，我发现除了做播客之类的事，我——我这儿还是稳稳当当的 90%。什么都没变，只是方式不同了。因为同时管理多个终端时，需要人介入的地方越少，你能接的任务就越多。任务可以非常大。其实有时任务越大，互动反倒越少。但你可以……我是说，或许这只能说明我的生活有多乱，有那么多小问题要解决。我感觉有生以来第一次，我真的能把它们解决了。
 
-**Katelyn Lesse (00:34:17)** Well, that might have to do also with your position in terms of your leadership role also. ‘Cause I as you say 90%, I find myself being outside of doing podcast type things. I- I’m pretty solidly at that 90%. Just nothing has changed. It’s just different. Because what happens in terms of multiplexing terminals, the less human in the loop is needed, the more tasks you can take on. And those tasks can be really big. In fact, sometimes the bigger the task, the less interaction is needed. But then you can s… I mean, maybe it just speaks to how much of a mess my life is, that there’s a lot of small problems to solve. And I feel like for the first time ever, I’m actually getting to solve them.
-
-> 译注：原稿标作凯特琳，说话人却提到自己做播客，可能仍是莱克斯在追问。未核听音频，保留原署名。
+**Lex Fridman (00:34:17)** Well, that might have to do also with your position in terms of your leadership role also. ‘Cause I as you say 90%, I find myself being outside of doing podcast type things. I- I’m pretty solidly at that 90%. Just nothing has changed. It’s just different. Because what happens in terms of multiplexing terminals, the less human in the loop is needed, the more tasks you can take on. And those tasks can be really big. In fact, sometimes the bigger the task, the less interaction is needed. But then you can s… I mean, maybe it just speaks to how much of a mess my life is, that there’s a lot of small problems to solve. And I feel like for the first time ever, I’m actually getting to solve them.
 
 <!-- T109P01 -->
 **鲍里斯（00:35:07）** 有一点对我有帮助，就是往上一层看。如果我总是在重复做同类任务，或者有一堆小任务……但它们都跟踪记录在邮件之类的地方，我就试着提升一层，让 Claude 接管那个更高层次的事。这有点帮助。不过你看，我是工程师，整天都在写代码，我就是这么过的。但工程师从来就不只是写代码，对吧？我们还做一大堆别的事，比如调试、性能分析、读错误报告。我一直在跟用户交流，我们也希望团队里每个工程师都这样做。
@@ -130,9 +126,9 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 **Boris Cherny (00:35:07)** The thing that’s helped me a bit is kinda going up a level. When I tend to do the same kinds of tasks over and over, or like a bunch of small tasks or… But it’s all tracked in email or something like that. I’ll try to go up a level and just have Claude own that higher level thing. And that helps a little bit. But I mean, look, I’m an engineer. I’m coding all day. So that’s what I’m doing. But the thing is like for engineers, it’s never just been writing code, right? There’s all this other stuff we do. We do like, we do debugging, we do performance profiling, we read through bug reports. I’m talking to users all the time, and this is something we expect every single engineer on the team to do.
 
 <!-- T110P01 -->
-**凯特琳（00:35:44）** 那么从你醒来到第一次跟 Claude 互动，是 30 秒左右？还是五分钟？
+**莱克斯（00:35:44）** 那么从你醒来到第一次跟 Claude 互动，是 30 秒左右？还是五分钟？
 
-**Katelyn Lesse (00:35:44)** So from the moment you wake up to your first interaction Claude, is this like 30 seconds? Is it five minutes?
+**Lex Fridman (00:35:44)** So from the moment you wake up to your first interaction Claude, is this like 30 seconds? Is it five minutes?
 
 <!-- T111P01 -->
 **鲍里斯（00:35:52）** 大概 30 秒。
@@ -140,9 +136,9 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 **Boris Cherny (00:35:52)** Probably 30 seconds.
 
 <!-- T112P01 -->
-**凯特琳（00:35:53）** 好。那从你最后一次跟 Claude 互动到睡着，这个间隔是多少？也大概 30 秒？
+**莱克斯（00:35:53）** 好。那从你最后一次跟 Claude 互动到睡着，这个间隔是多少？也大概 30 秒？
 
-**Katelyn Lesse (00:35:53)** Okay. All right. And what, so, and then the moment you fall asleep the delta, the time between your last interaction with Claude and the moment you fall asleep is what? Also 30 seconds, about?
+**Lex Fridman (00:35:53)** Okay. All right. And what, so, and then the moment you fall asleep the delta, the time between your last interaction with Claude and the moment you fall asleep is what? Also 30 seconds, about?
 
 <!-- T113P01 -->
 **鲍里斯（00:36:07）** 五分钟左右。
@@ -150,9 +146,9 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 **Boris Cherny (00:36:07)** Like five minutes.
 
 <!-- T114P01 -->
-**凯特琳（00:36:08）** 五分钟？那睡前你会尽量做什么？尽可能多启动一些任务？是不是知道自己已经启动了好多重大工作——就能安心睡觉了？
+**莱克斯（00:36:08）** 五分钟？那睡前你会尽量做什么？尽可能多启动一些任务？是不是知道自己已经启动了好多重大工作——就能安心睡觉了？
 
-**Katelyn Lesse (00:36:08)** Five minutes? So what do you try to do before bed? Do you try to launch as many things as possible? Is there kind of this feeling where you can sleep easy knowing- … you’ve launched a lot of major efforts-
+**Lex Fridman (00:36:08)** Five minutes? So what do you try to do before bed? Do you try to launch as many things as possible? Is there kind of this feeling where you can sleep easy knowing- … you’ve launched a lot of major efforts-
 
 <!-- T115P01 -->
 **鲍里斯（00:36:21）** 以前是那样。
@@ -160,9 +156,9 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 **Boris Cherny (00:36:21)** That’s what it used to be
 
 <!-- T116P01 -->
-**凯特琳（00:36:22）** ……跑一整夜？
+**莱克斯（00:36:22）** ……跑一整夜？
 
-**Katelyn Lesse (00:36:22)** … into the night?
+**Lex Fridman (00:36:22)** … into the night?
 
 <!-- T117P01 -->
 **鲍里斯（00:36:22）** 以前是那样。我……奇怪的是，模型进步得太快了，我用模型的方式也一直在变。比如六个月前，我可能会说，能启动多少个 Claude 就启动多少个，让它们跑一整夜，还会尽量把最大的工作安排进去。但现在 Claude 一直在做这些工作，所以我其实不常需要这样启动东西。有时我会安排任务过夜，但一天中任何时候，我都有几百、几千个智能体在外面做事，真不用留到晚上。

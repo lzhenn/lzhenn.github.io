@@ -11,7 +11,7 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 
 [原版视频](https://www.youtube.com/watch?v=Ghu6Od2nCuA) · [节目原页（2026 年 12 月 20 日）](https://lexfridman.com/boris-cherny-katelyn-lesse) · [英文文字稿](https://lexfridman.com/boris-cherny-katelyn-lesse-transcript)。原节目、视频及文字稿版权归 Lex Fridman Podcast 及相关权利人所有。本中英文对照翻译稿件，仅作为交流学习之用。
 
-时间戳和说话人沿用英文文字稿，时间与视频章节有偏移。未逐句核听音频。插图为编者选配。
+时间戳沿用英文文字稿，对应 YouTube 视频版。说话人已对照原片复核，少数重叠的简短插话按声音和上下文判断。插图为编者选配。
 
 ## 竞争对手教会了他们什么？
 
@@ -107,9 +107,9 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 **Lex Fridman (01:34:35)** Yeah. So prompt injection is just an example of a really, really important aspect to get right, and then there are strong evals that help you on that front. But I think the public vibes of the thing, especially in programming, because of course, programmers are known to be patient and understanding and nuanced and balanced people that don’t state their opinion.
 
 <!-- T268P01 -->
-**鲍里斯（01:34:56）** 他在开玩笑，提醒一下。
+**凯特琳（01:34:56）** 他在开玩笑，提醒一下。
 
-**Boris Cherny (01:34:56)** He’s joking, just so you know.
+**Katelyn Lesse (01:34:56)** He’s joking, just so you know.
 
 <!-- T269P01 -->
 **莱克斯（01:34:57）** 我说的全是反话。反话啊，我刚学会的。不过挺有意思。观察人的心理挺有意思。首先有个飞机上 Wi-Fi 那样的现象，你很快习惯模型的聪明程度，然后就开始抱怨。人好像就是这样。还有些持续不断的阴谋论，也许你可以回应一下。也不算阴谋论，就是一种感觉，Anthropic 是不是在把模型变笨？去 Reddit 看看，就有人说“肯定的，这模型变笨了”。
@@ -236,9 +236,9 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 **Boris Cherny (01:40:55)** Well, you gotta break down the vibes. So the problem is like vibes don’t really scale, right? Like I can be like, “Yeah, good model,” and then Katelyn will be like, “Is it?” And then so like you-
 
 <!-- T293P01 -->
-**莱克斯（01:41:04）** 对。
+**凯特琳（01:41:04）** 对。
 
-**Lex Fridman (01:41:04)** Yeah
+**Katelyn Lesse (01:41:04)** Yeah
 
 <!-- T294P01 -->
 **鲍里斯（01:41:04）** ……得能把感觉转化为评估，但也需要这些，才能不断迭代。得看它是在变好还是变差。规模大了就得能测量，要讲科学。

@@ -11,7 +11,7 @@ _书童按：本篇是《莱克斯·弗里德曼播客》第 507 期《Anthropic
 
 [原版视频](https://www.youtube.com/watch?v=Ghu6Od2nCuA) · [节目原页（2026 年 12 月 20 日）](https://lexfridman.com/boris-cherny-katelyn-lesse) · [英文文字稿](https://lexfridman.com/boris-cherny-katelyn-lesse-transcript)。原节目、视频及文字稿版权归 Lex Fridman Podcast 及相关权利人所有。本中英文对照翻译稿件，仅作为交流学习之用。
 
-时间戳和说话人沿用英文文字稿，时间与视频章节有偏移。未逐句核听音频。插图为编者选配。
+时间戳沿用英文文字稿，对应 YouTube 视频版。说话人已对照原片复核，少数重叠的简短插话按声音和上下文判断。插图为编者选配。
 
 ## 多派几个智能体就会更聪明吗？
 
